@@ -1,6 +1,6 @@
 ---
 title: "Nextpad++ version 1.1.4 Release"
-date: 2026-12-08
+date: 2026-12-09
 description: Nextpad++ version 1.1.4 Release notes for macOS and Linux. Drag tabs out into their own windows and back. Big files scroll like small ones and round of everyday fixes.
 tags: [nextpad++, version 1.1.4, macos, linux, tabs, performance]
 ---
