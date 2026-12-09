@@ -105,7 +105,7 @@ I want to thank **Adrian Curtin** for the tab tear-off concept and the entire la
 
 **Linux**
 
-Version 1.1.4 to match macOS will follow in a week, as with 1.1.3. I added Flatpak packaging, likely with AppImage to follow spcifically for some immutable versions on Linux like Bazzite.
+Version 1.1.4 to match macOS will follow in a week, as with 1.1.3. I added Flatpak packaging, likely with AppImage to follow specifically for some immutable versions of Linux like Bazzite.
 
 **iOS / iPadOS**
 
