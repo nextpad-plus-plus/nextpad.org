@@ -13,6 +13,7 @@ tags: [nextpad++, ADIF Lint, macos]
 
 **ADIF Lint is genuinely useful to radio amateurs and I added it to the news because I have never seen a plugin take a text editor this far.**
 
+***  
 
 
 **ADIF Lint** turns [Nextpad++](https://nextpad.org) into a logbook workbench for amateur radio. It checks [ADIF 3.1.8](https://www.adif.org/318/ADIF_318.htm) logs (`.adi`, `.adif`) as you type and repairs them, and it adds what you need around a log: logging contacts, POTA, WWFF and SOTA activations, spots, QSOs captured from WSJT-X and N1MM, an operating map of your log and of who's on the air now, and QSL sync with LoTW, QRZ.com, Club Log and eQSL.
