@@ -25,6 +25,9 @@ You could always split the view and clone a document, but the tabs themselves st
 
 Everything about the document travels with it: unsaved changes, undo history, encoding, bookmarks, its pinned state, even its tab color. Close the last tab of a secondary window and the window folds away quietly. The main window always stays.
 
+
+![device-sync-continue](npp_v1.1.4_updates/tab-dragging.webp) *Drag Tab into an axisting or out into a new window*
+
 One deliberate rule: **cloned tabs don't move**. A clone exists to sit next to its sibling, so its menu items stay dimmed and a drag just reorders it. Dragging windows around is for documents, and documents handle it fully.
 
 ---
