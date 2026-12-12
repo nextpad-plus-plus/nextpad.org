@@ -7,11 +7,18 @@ tags: [nextpad++, ADIF Lint, macos]
 
 # ADIF Lint for Nextpad++ (macOS)
 
-*Most plugins add a feature to the editor. This one turns the editor into something you can sit and watch.*
 
-*Amateur radio operators keep a logbook: a plain text file listing every station they have ever talked to, where it was and when. ADIF Lint starts modestly, checking that file for mistakes as you type, the way an editor checks code. But it doesn't stop there. It listens to the networks where operators around the world report who is transmitting right now, and it draws all of it on a globe you spin with your mouse. Every contact you have ever made sits at its real place on Earth. Stations on the air at this very minute light up as they are reported. You can watch where it is day and where it is night, how the sun is behaving, even where the northern lights are expected — all live, all updating on its own, all inside a text editor.*
+![device-sync-continue](adif_lint/screen02.webp)
+
+
 
 **ADIF Lint is genuinely useful to radio amateurs and I added it to the news because I have never seen a plugin take a text editor this far.**
+
+Most plugins add a feature to the editor. This one turns the editor into something you can sit and watch.
+
+Amateur radio operators keep a logbook: a plain text file listing every station they have ever talked to, where it was and when. ADIF Lint starts modestly, checking that file for mistakes as you type, the way an editor checks code. But it doesn't stop there. It listens to the networks where operators around the world report who is transmitting right now, and it draws all of it on a globe you spin with your mouse. Every contact you have ever made sits at its real place on Earth. Stations on the air at this very minute light up as they are reported. You can watch where it is day and where it is night, how the sun is behaving, even where the northern lights are expected — all live, all updating on its own, all inside a text editor.
+
+
 
 ***  
 
