@@ -9,7 +9,7 @@ tags: [nextpad++, version 1.1.4, macos, linux, tabs, performance]
 
 # Nextpad++ v1.1.4 — Release Notes
 
-Successor to **v1.1.3** (November 13th, 2026). As usual, **macOS and Linux versions stay in sync from one set of release notes**. Everything below applies to both platforms unless it says otherwise. Linux version 1.1.4 will be available in a week for ARM, AMD64, 32bit, Flatpak and also in Ubuntu SnapStore. 
+Successor to **v1.1.3** (November 13th, 2026). As usual, **macOS and Linux versions stay in sync from one set of release notes**. Everything below applies to both platforms unless it says otherwise.
 
 After the Device Sync cycle this one is shorter, but it carries two things - tabs you can drag, and more snappiness when working with large files.
 
@@ -108,11 +108,11 @@ I want to thank **Adrian Curtin** for the tab tear-off concept and the entire la
 
 **Linux**
 
-Version 1.1.4 to match macOS will follow in a week, as with 1.1.3. I added Flatpak packaging, likely with AppImage to follow specifically for some immutable versions of Linux like Bazzite.
+Version 1.1.4 to match macOS is there. I added Flatpak packaging and likely with AppImage to follow specifically for some immutable versions of Linux like Bazzite.
 
 **iOS / iPadOS**
 
-The iOS app continues on its own release rhythm in the App Store and will catch up to its macOS sibling full parity very soon.
+The iOS app continues on its own release rhythm in the App Store and will catch up to its macOS sibling full parity very soon. 
 
 **All platforms**
 
